@@ -1,0 +1,46 @@
+{
+  "kitti": {
+    "voxel": 3.0,
+    "support": 32.0,
+    "neighbors": 32,
+    "bw0": 112.0,
+    "bw1": 0.0,
+    "temperature0": 1.0,
+    "temperature1": 0.75,
+    "stop_scale": 0.03125,
+    "scale_floor": 0.0
+  },
+  "eth3d": {
+    "voxel": 0.125,
+    "support": 8.0,
+    "neighbors": 16,
+    "bw0": 16.0,
+    "bw1": 0.0,
+    "temperature0": 1.0,
+    "temperature1": 1.0,
+    "stop_scale": 0.125,
+    "scale_floor": 0.0
+  },
+  "nuscenes": {
+    "voxel": 3.0,
+    "support": 32.0,
+    "neighbors": 32,
+    "bw0": 112.0,
+    "bw1": 0.0,
+    "temperature0": 1.0,
+    "temperature1": 0.75,
+    "stop_scale": 0.03125,
+    "scale_floor": 0.0
+  },
+  "waymo": {
+    "voxel": 1.0,
+    "support": 8.0,
+    "neighbors": 32,
+    "bw0": 28.0,
+    "bw1": 0.0,
+    "temperature0": 1.0,
+    "temperature1": 0.75,
+    "stop_scale": 0.125,
+    "scale_floor": 0.0
+  }
+}

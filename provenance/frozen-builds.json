@@ -1,0 +1,160 @@
+{
+  "single": {
+    "build": "kitti04_single_resolution_speed_20261024_v1/build_occupancy",
+    "bin_reference_sha256": "6cbb041d623616bfde375def2572a1e82b721a56f966318b76bc390a19f98e2c",
+    "pcd_reference_sha256": "37430988525d10d7ecae0aa69cbe49471d1a452404c3fafafad1bdbc1f0fde3f",
+    "sources": {
+      "src/common/detail/endpoint_evidence_gpu_full_kitti_20261010/energy.cuh": {
+        "original_sha256": "814b8ac1551f0f80505e97d73ee0e446467487f013714c032d57e92f1db211a3",
+        "export_sha256": "814b8ac1551f0f80505e97d73ee0e446467487f013714c032d57e92f1db211a3"
+      },
+      "src/common/detail/endpoint_evidence_gpu_full_kitti_20261010/mode.hpp": {
+        "original_sha256": "d39906a8e5ce16e54847dba0f45c373c72694d6551d332df78887eaca6e91f9b",
+        "export_sha256": "d39906a8e5ce16e54847dba0f45c373c72694d6551d332df78887eaca6e91f9b"
+      },
+      "src/common/detail/fp_kernel_sum_ablation_20261023/ablation.hpp": {
+        "original_sha256": "4d881278e7d29a9e220e27e27e0ce1307c06eef26d287e4bd2284d5c13512e28",
+        "export_sha256": "4d881278e7d29a9e220e27e27e0ce1307c06eef26d287e4bd2284d5c13512e28"
+      },
+      "src/common/detail/gpu_exact_knn_kernel.cuh": {
+        "original_sha256": "6594ecfb58a294dcb1e2ace49f29122c76210c266bcbb21c8463c5dcc844ccda",
+        "export_sha256": "6594ecfb58a294dcb1e2ace49f29122c76210c266bcbb21c8463c5dcc844ccda"
+      },
+      "src/common/detail/gpu_expanded_neighbor_cache.cuh": {
+        "original_sha256": "ef4b5fd3b1a016d3f51b61112d0557b7317edbb53f84bbeff0c9eeed02248e55",
+        "export_sha256": "ef4b5fd3b1a016d3f51b61112d0557b7317edbb53f84bbeff0c9eeed02248e55"
+      },
+      "src/common/detail/gpu_seeded_ball_refresh.cuh": {
+        "original_sha256": "973b325b65fee032682fe04992bbe838b483b0353973984f8fc50d05cb05fa19",
+        "export_sha256": "973b325b65fee032682fe04992bbe838b483b0353973984f8fc50d05cb05fa19"
+      },
+      "src/common/detail/surface_factor_probe.cpp": {
+        "original_sha256": "46238686f78520977d8d92caccc4fd8fa90709fa83e73aeb861def544a4b31c6",
+        "export_sha256": "46238686f78520977d8d92caccc4fd8fa90709fa83e73aeb861def544a4b31c6"
+      },
+      "src/common/detail/unified_fp_ablation_20261019/kernel/float_pair.cuh": {
+        "original_sha256": "3d37697d1f2041d162c4822c64dc57f8d68cf951d44c28cab8bbfec2d58c3354",
+        "export_sha256": "3d37697d1f2041d162c4822c64dc57f8d68cf951d44c28cab8bbfec2d58c3354"
+      },
+      "src/common/detail/unified_fp_ablation_20261019/kernel/precision_cache_tests.cuh": {
+        "original_sha256": "8838e61a0bdba5b9ca6b41156c62dbe85c98b438e6c6a275ff05b0dd5cd64334",
+        "export_sha256": "8838e61a0bdba5b9ca6b41156c62dbe85c98b438e6c6a275ff05b0dd5cd64334"
+      },
+      "src/common/detail/unified_fp_ablation_20261019/kernel/precision_reuse.cuh": {
+        "original_sha256": "3864c9b0b6ff18a3cb6122cb6b8934d2304eb4dd15a7af0ab4b02383602bffd2",
+        "export_sha256": "3864c9b0b6ff18a3cb6122cb6b8934d2304eb4dd15a7af0ab4b02383602bffd2"
+      },
+      "src/common/detail/unified_fp_ablation_20261019/kernel/query_api.cuh": {
+        "original_sha256": "0d4411af3520568f8d3c6b1c8a5d12197aa76764c4f87edf4b78d6dba229465d",
+        "export_sha256": "0ce7fb38efd5107bffa66497139d72f4150279fe0a59aa4f69e9eaf6dacebe31"
+      },
+      "src/single/engine/conditional_surface_kernel_probe.cpp": {
+        "original_sha256": "32c3b05428ea48f3eac33f8541f4eafd93ab1adb801e2b9df195b5d26e65e27d",
+        "export_sha256": "f0b8bee2f40fc5d584f516d26b4d01771b61453df84971b83c921d2941b35a0a"
+      },
+      "src/common/engine/footprint_normalized_csk_runner.cpp": {
+        "original_sha256": "1bccf531e9400e5502c2a167a46a2ac05ef2f30cb99fb7d3ac56a8fb2d75f0fb",
+        "export_sha256": "7928c6c4393b9ee0da311ff07c0bbbf60fa114ba87294dbec0046cc75cb7f628"
+      },
+      "src/single/engine/gpu_exact_knn_backend.cu": {
+        "original_sha256": "ecfee5833860a8aa26d2af1bf515b66136ae846970903d74128cd12422dadd45",
+        "export_sha256": "8357362d20968fb95de96ce34b450b26873ab0e8a35e96ea6279459ea7770dad"
+      },
+      "src/common/engine/gpu_exact_knn_backend.hpp": {
+        "original_sha256": "fca63ed79243b40ae6257911a45880ae9d9d75b3320e038f3f4deda2a501e102",
+        "export_sha256": "fca63ed79243b40ae6257911a45880ae9d9d75b3320e038f3f4deda2a501e102"
+      },
+      "src/common/engine/multiresolution_fpn_csk_resident.cpp": {
+        "original_sha256": "e173fd361488abd9a4bd5a2a1fd52b79313881155c6fe18e68e3074f9bda883a",
+        "export_sha256": "1fccdc7c2ef7257c9cd68c092db077fcfed1e75e32ef6e9c9b1ada836fea5728"
+      },
+      "src/single/engine/multiresolution_fpn_csk_runner.cpp": {
+        "original_sha256": "58c6c48dbab7befa186fab6074fed262ac09abb9298dce7c7402f07640b746b8",
+        "export_sha256": "5fe021212f9e700ae7f981f18bdb66b21c0f258e5480f8d31abddef707962e40"
+      },
+      "src/single/engine/shared_kernel.cuh": {
+        "original_sha256": "e1ba24a2f41fe221912827c118568f6e1174a84b0f1a987455f9f0c502aa1a04",
+        "export_sha256": "37e1e790ad29b45b93217acda6fd062a4515802d05bb12a8d0da14cc230f66b0"
+      }
+    }
+  },
+  "multi": {
+    "build": "fp_kernel_sum_ablation_20261023_v1/build",
+    "bin_reference_sha256": "f9bf3f3ba05a7195c5165e6d242ab8a5c2416ecd5b24b90bbc853945e7eb6828",
+    "pcd_reference_sha256": "cfee9f60160c2f613a1d7edbb9939054d9ea1c322feaf5e56c7ec2ca8c6a4363",
+    "sources": {
+      "src/common/detail/endpoint_evidence_gpu_full_kitti_20261010/energy.cuh": {
+        "original_sha256": "814b8ac1551f0f80505e97d73ee0e446467487f013714c032d57e92f1db211a3",
+        "export_sha256": "814b8ac1551f0f80505e97d73ee0e446467487f013714c032d57e92f1db211a3"
+      },
+      "src/common/detail/endpoint_evidence_gpu_full_kitti_20261010/mode.hpp": {
+        "original_sha256": "d39906a8e5ce16e54847dba0f45c373c72694d6551d332df78887eaca6e91f9b",
+        "export_sha256": "d39906a8e5ce16e54847dba0f45c373c72694d6551d332df78887eaca6e91f9b"
+      },
+      "src/common/detail/fp_kernel_sum_ablation_20261023/ablation.hpp": {
+        "original_sha256": "4d881278e7d29a9e220e27e27e0ce1307c06eef26d287e4bd2284d5c13512e28",
+        "export_sha256": "4d881278e7d29a9e220e27e27e0ce1307c06eef26d287e4bd2284d5c13512e28"
+      },
+      "src/multi/detail/fp_kernel_sum_ablation_20261023/shared_kernel.cuh": {
+        "original_sha256": "c12136723bf56d48defc4733c2a20a9f4e3159fca1de8ba25942f9ffd1c66cd5",
+        "export_sha256": "8adbd58a9f4e53347e0ac8ef9b2b076659e2d0ad735193664993af54abb1a117"
+      },
+      "src/common/detail/gpu_exact_knn_kernel.cuh": {
+        "original_sha256": "6594ecfb58a294dcb1e2ace49f29122c76210c266bcbb21c8463c5dcc844ccda",
+        "export_sha256": "6594ecfb58a294dcb1e2ace49f29122c76210c266bcbb21c8463c5dcc844ccda"
+      },
+      "src/common/detail/gpu_expanded_neighbor_cache.cuh": {
+        "original_sha256": "ef4b5fd3b1a016d3f51b61112d0557b7317edbb53f84bbeff0c9eeed02248e55",
+        "export_sha256": "ef4b5fd3b1a016d3f51b61112d0557b7317edbb53f84bbeff0c9eeed02248e55"
+      },
+      "src/common/detail/gpu_seeded_ball_refresh.cuh": {
+        "original_sha256": "973b325b65fee032682fe04992bbe838b483b0353973984f8fc50d05cb05fa19",
+        "export_sha256": "973b325b65fee032682fe04992bbe838b483b0353973984f8fc50d05cb05fa19"
+      },
+      "src/common/detail/surface_factor_probe.cpp": {
+        "original_sha256": "46238686f78520977d8d92caccc4fd8fa90709fa83e73aeb861def544a4b31c6",
+        "export_sha256": "46238686f78520977d8d92caccc4fd8fa90709fa83e73aeb861def544a4b31c6"
+      },
+      "src/common/detail/unified_fp_ablation_20261019/kernel/float_pair.cuh": {
+        "original_sha256": "3d37697d1f2041d162c4822c64dc57f8d68cf951d44c28cab8bbfec2d58c3354",
+        "export_sha256": "3d37697d1f2041d162c4822c64dc57f8d68cf951d44c28cab8bbfec2d58c3354"
+      },
+      "src/common/detail/unified_fp_ablation_20261019/kernel/precision_cache_tests.cuh": {
+        "original_sha256": "8838e61a0bdba5b9ca6b41156c62dbe85c98b438e6c6a275ff05b0dd5cd64334",
+        "export_sha256": "8838e61a0bdba5b9ca6b41156c62dbe85c98b438e6c6a275ff05b0dd5cd64334"
+      },
+      "src/common/detail/unified_fp_ablation_20261019/kernel/precision_reuse.cuh": {
+        "original_sha256": "3864c9b0b6ff18a3cb6122cb6b8934d2304eb4dd15a7af0ab4b02383602bffd2",
+        "export_sha256": "3864c9b0b6ff18a3cb6122cb6b8934d2304eb4dd15a7af0ab4b02383602bffd2"
+      },
+      "src/common/detail/unified_fp_ablation_20261019/kernel/query_api.cuh": {
+        "original_sha256": "0d4411af3520568f8d3c6b1c8a5d12197aa76764c4f87edf4b78d6dba229465d",
+        "export_sha256": "0ce7fb38efd5107bffa66497139d72f4150279fe0a59aa4f69e9eaf6dacebe31"
+      },
+      "src/multi/engine/conditional_surface_kernel_probe.cpp": {
+        "original_sha256": "e3eefac17799f940ceb272216749a048859eed5e0b08a0d6e4ba294b42543da9",
+        "export_sha256": "b5232259e18b7e0ea3ac5ef866ccd6a32f9c6df9c94ea0fc8bb951ff496d313e"
+      },
+      "src/common/engine/footprint_normalized_csk_runner.cpp": {
+        "original_sha256": "e20818c21441e5b28eb0d038ac0748d64209f9841ab94930210034f7e5fe5845",
+        "export_sha256": "7928c6c4393b9ee0da311ff07c0bbbf60fa114ba87294dbec0046cc75cb7f628"
+      },
+      "src/multi/engine/gpu_exact_knn_backend.cu": {
+        "original_sha256": "adf9de95c9adfdaa89063799ac11129fe2039529d16fe8b1fd63b55ced16a835",
+        "export_sha256": "973458702b13d199dbbf46cd2ec98713cd6f7b2c8dec0c2561b65e61b575cf75"
+      },
+      "src/common/engine/gpu_exact_knn_backend.hpp": {
+        "original_sha256": "fca63ed79243b40ae6257911a45880ae9d9d75b3320e038f3f4deda2a501e102",
+        "export_sha256": "fca63ed79243b40ae6257911a45880ae9d9d75b3320e038f3f4deda2a501e102"
+      },
+      "src/common/engine/multiresolution_fpn_csk_resident.cpp": {
+        "original_sha256": "c0aea7ba9677ff0f5f222d0eeb0ac3c4e4f13a2de0f729ceb3bc1c692dca61fb",
+        "export_sha256": "1fccdc7c2ef7257c9cd68c092db077fcfed1e75e32ef6e9c9b1ada836fea5728"
+      },
+      "src/multi/engine/multiresolution_fpn_csk_runner.cpp": {
+        "original_sha256": "8f8c1a3d93f2f6fac5068cb3dba782569968c74122727e6d839590e42e14356f",
+        "export_sha256": "08eca52b5639b0786184737844ab2ccdc277aabb66ecd3f19cbc5bc4b484ad65"
+      }
+    }
+  }
+}
