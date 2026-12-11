@@ -1,0 +1,67 @@
+{
+  "kitti": {
+    "engine": "kitti",
+    "format": "bin",
+    "threads": 2,
+    "environment": {
+      "FPCVO_ABLATION_VARIANT": "S6",
+      "FP_SINGLE_VOXEL": "3.0",
+      "FP_SINGLE_SUPPORT": "32.0",
+      "FP_SINGLE_NEIGHBORS": "32",
+      "FP_SINGLE_NEIGHBORS0": "32",
+      "FP_SINGLE_NEIGHBORS1": "32",
+      "FP_SINGLE_BW0": "112.0",
+      "FP_SINGLE_BW1": "0.0",
+      "FP_SINGLE_STOP_SCALE": "0.03125",
+      "FP_SINGLE_TEMPERATURE0": "1.0",
+      "FP_SINGLE_TEMPERATURE1": "0.75",
+      "FP_SINGLE_SCALE_FLOOR": "0.0"
+    }
+  },
+  "eth3d": {
+    "engine": "eth3d",
+    "format": "pcd",
+    "threads": 2,
+    "environment": {
+      "FPCVO_ABLATION_VARIANT": "S6",
+      "FP_SINGLE_VOXEL": "0.125",
+      "FP_SINGLE_SUPPORT": "8.0",
+      "FP_SINGLE_NEIGHBORS": "16",
+      "FP_SINGLE_NEIGHBORS0": "16",
+      "FP_SINGLE_NEIGHBORS1": "16",
+      "FP_SINGLE_BW0": "16.0",
+      "FP_SINGLE_BW1": "0.0",
+      "FP_SINGLE_STOP_SCALE": "0.125"
+    }
+  },
+  "nuscenes": {
+    "engine": "nuscenes",
+    "format": "pcd",
+    "threads": 4,
+    "environment": {}
+  },
+  "waymo": {
+    "engine": "adaptive",
+    "format": "pcd",
+    "threads": 4,
+    "environment": {
+      "FPCVO_DEV_ADAPTIVE_TANGENT": "1",
+      "FPCVO_DEV_NATIVE_SEARCH": "1",
+      "FPCVO_DEV_SCALAR_LEVERAGE": "1",
+      "FPCVO_DEV_CAPTURE_WIDTH": "1",
+      "FPCVO_DEV_CAPTURE_GRID": "1"
+    }
+  },
+  "modelnet40": {
+    "engine": "adaptive",
+    "format": "pcd",
+    "threads": 4,
+    "environment": {
+      "FPCVO_DEV_ADAPTIVE_TANGENT": "1",
+      "FPCVO_DEV_NATIVE_SEARCH": "1",
+      "FPCVO_DEV_SCALAR_LEVERAGE": "1",
+      "FPCVO_DEV_CAPTURE_WIDTH": "1",
+      "FPCVO_DEV_CAPTURE_GRID": "1"
+    }
+  }
+}

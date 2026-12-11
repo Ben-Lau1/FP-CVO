@@ -1,0 +1,171 @@
+{
+  "kitti": {
+    "executable_sha256": "dfb368b4e31a2f2161f02e6dee347c790a5fd0a0c3da08b6a8de0cda2cfe7823",
+    "backend": "multi",
+    "source": "engine/multiresolution_fpn_csk_resident.cpp",
+    "files": {
+      "src/paper/shared/detail/endpoint_evidence_gpu_full_kitti_20261010/mode.hpp": {
+        "original_sha256": "d39906a8e5ce16e54847dba0f45c373c72694d6551d332df78887eaca6e91f9b",
+        "export_sha256": "d39906a8e5ce16e54847dba0f45c373c72694d6551d332df78887eaca6e91f9b"
+      },
+      "src/paper/shared/detail/fp_kernel_sum_ablation_20261023/ablation.hpp": {
+        "original_sha256": "4d881278e7d29a9e220e27e27e0ce1307c06eef26d287e4bd2284d5c13512e28",
+        "export_sha256": "4d881278e7d29a9e220e27e27e0ce1307c06eef26d287e4bd2284d5c13512e28"
+      },
+      "src/paper/shared/detail/surface_factor_probe.cpp": {
+        "original_sha256": "46238686f78520977d8d92caccc4fd8fa90709fa83e73aeb861def544a4b31c6",
+        "export_sha256": "46238686f78520977d8d92caccc4fd8fa90709fa83e73aeb861def544a4b31c6"
+      },
+      "src/paper/shared/engine/conditional_surface_kernel_probe.cpp": {
+        "original_sha256": "619b4f6c9e96ffff32b3a1a1d8eb780057807b6471e7f31066b850eb45550d96",
+        "export_sha256": "f0b8bee2f40fc5d584f516d26b4d01771b61453df84971b83c921d2941b35a0a"
+      },
+      "src/paper/shared/engine/footprint_normalized_csk_runner.cpp": {
+        "original_sha256": "d11fd4112f50d761fcfa6d4cdee510a90137d825e914696317b2c921293f04d2",
+        "export_sha256": "7928c6c4393b9ee0da311ff07c0bbbf60fa114ba87294dbec0046cc75cb7f628"
+      },
+      "src/paper/kitti/engine/gpu_exact_knn_backend.hpp": {
+        "original_sha256": "fca63ed79243b40ae6257911a45880ae9d9d75b3320e038f3f4deda2a501e102",
+        "export_sha256": "fca63ed79243b40ae6257911a45880ae9d9d75b3320e038f3f4deda2a501e102"
+      },
+      "src/paper/shared/engine/multiresolution_fpn_csk_resident.cpp": {
+        "original_sha256": "a7c11100310b4f63715fd1c9afc20b8a81fcba8fbdaa43641fb06c3b3a1807cb",
+        "export_sha256": "1fccdc7c2ef7257c9cd68c092db077fcfed1e75e32ef6e9c9b1ada836fea5728"
+      },
+      "src/paper/kitti/engine/multiresolution_fpn_csk_runner.cpp": {
+        "original_sha256": "306adce44f2cb7439accbb784b93d88eff8203b489942230793b8361ae3c1bfb",
+        "export_sha256": "a6d4acd4fb8b472bb599f637080000d405b15d92d18ff9b60c0ebded19331144"
+      }
+    }
+  },
+  "eth3d": {
+    "executable_sha256": "a91396576621cb48386b82919458907c08aaddb0a8fa702965eb9d5c28378926",
+    "backend": "multi",
+    "source": "engine/multiresolution_fpn_csk_resident.cpp",
+    "files": {
+      "src/paper/shared/detail/endpoint_evidence_gpu_full_kitti_20261010/mode.hpp": {
+        "original_sha256": "d39906a8e5ce16e54847dba0f45c373c72694d6551d332df78887eaca6e91f9b",
+        "export_sha256": "d39906a8e5ce16e54847dba0f45c373c72694d6551d332df78887eaca6e91f9b"
+      },
+      "src/paper/shared/detail/fp_kernel_sum_ablation_20261023/ablation.hpp": {
+        "original_sha256": "4d881278e7d29a9e220e27e27e0ce1307c06eef26d287e4bd2284d5c13512e28",
+        "export_sha256": "4d881278e7d29a9e220e27e27e0ce1307c06eef26d287e4bd2284d5c13512e28"
+      },
+      "src/paper/shared/detail/surface_factor_probe.cpp": {
+        "original_sha256": "46238686f78520977d8d92caccc4fd8fa90709fa83e73aeb861def544a4b31c6",
+        "export_sha256": "46238686f78520977d8d92caccc4fd8fa90709fa83e73aeb861def544a4b31c6"
+      },
+      "src/paper/shared/engine/conditional_surface_kernel_probe.cpp": {
+        "original_sha256": "e6219255a02b5d214930f244a0fa495c144286819bf508facf3230dbd3b64d55",
+        "export_sha256": "f0b8bee2f40fc5d584f516d26b4d01771b61453df84971b83c921d2941b35a0a"
+      },
+      "src/paper/shared/engine/footprint_normalized_csk_runner.cpp": {
+        "original_sha256": "64aecb9b7beb2f240433eaa9ee3df30ed95ce81f9aaefeaf125ab8921ce06353",
+        "export_sha256": "7928c6c4393b9ee0da311ff07c0bbbf60fa114ba87294dbec0046cc75cb7f628"
+      },
+      "src/paper/eth3d/engine/gpu_exact_knn_backend.hpp": {
+        "original_sha256": "fca63ed79243b40ae6257911a45880ae9d9d75b3320e038f3f4deda2a501e102",
+        "export_sha256": "fca63ed79243b40ae6257911a45880ae9d9d75b3320e038f3f4deda2a501e102"
+      },
+      "src/paper/shared/engine/multiresolution_fpn_csk_resident.cpp": {
+        "original_sha256": "1297856ec1a021d65d728f79b435c815ee92b3f9b8ccfcfea456c07db1fe11d1",
+        "export_sha256": "1fccdc7c2ef7257c9cd68c092db077fcfed1e75e32ef6e9c9b1ada836fea5728"
+      },
+      "src/paper/eth3d/engine/multiresolution_fpn_csk_runner.cpp": {
+        "original_sha256": "77a24d715e571d4ff3332043956690b1ebc6538b92732b54e6d05f2886ae50b0",
+        "export_sha256": "e0f58578ab5348e0af5097bf1b5711b5920c95b557007c14bf6c1647011ae280"
+      }
+    }
+  },
+  "nuscenes": {
+    "executable_sha256": "29fb04472f751d996ba9726158eb033f8d8d20fa636d00517f7cb9d1cb43662d",
+    "backend": "legacy",
+    "source": "engine/multiresolution_fpn_csk_resident.cpp",
+    "files": {
+      "src/paper/shared/detail/endpoint_evidence_gpu_full_kitti_20261010/mode.hpp": {
+        "original_sha256": "d39906a8e5ce16e54847dba0f45c373c72694d6551d332df78887eaca6e91f9b",
+        "export_sha256": "d39906a8e5ce16e54847dba0f45c373c72694d6551d332df78887eaca6e91f9b"
+      },
+      "src/paper/shared/detail/surface_factor_probe.cpp": {
+        "original_sha256": "46238686f78520977d8d92caccc4fd8fa90709fa83e73aeb861def544a4b31c6",
+        "export_sha256": "46238686f78520977d8d92caccc4fd8fa90709fa83e73aeb861def544a4b31c6"
+      },
+      "src/paper/nuscenes/engine/conditional_surface_kernel_probe.cpp": {
+        "original_sha256": "61304536a160d136846a2290011f98a328e2e1d30ee8a51f3dba645eb069713f",
+        "export_sha256": "b70a9b0cf30fa669551d2a5844f30ab2773f26579d345fe6b58db01a2f017c2d"
+      },
+      "src/paper/nuscenes/engine/footprint_normalized_csk_runner.cpp": {
+        "original_sha256": "de7ae469e76bf8e933dcb51fffe8b8da594f89e70f82afeb04928d841ef26f73",
+        "export_sha256": "4d11b6cc3eb4b0b87300b483978dcce2ce9029a0c2954a73485f84fe593dbc6a"
+      },
+      "src/paper/shared/engine/gpu_exact_knn_backend.hpp": {
+        "original_sha256": "71cb8705c751fff0c00f42d2d17929b65892e61e69db005069f2e3df6e36d787",
+        "export_sha256": "71cb8705c751fff0c00f42d2d17929b65892e61e69db005069f2e3df6e36d787"
+      },
+      "src/paper/nuscenes/engine/multiresolution_fpn_csk_resident.cpp": {
+        "original_sha256": "ddc430e9c4458db1c23c50c9841973f250a61bef630205d07707aea68a14a33c",
+        "export_sha256": "279915d0f9f682ae7b031f0092dfe23cb39868889680d3fca4abd1ae2d1c079d"
+      },
+      "src/paper/nuscenes/engine/multiresolution_fpn_csk_runner.cpp": {
+        "original_sha256": "a9e6f0bfb881bb1a93526ada66a8bf475d7790699f21996f5f025a73e0b938ff",
+        "export_sha256": "08eca52b5639b0786184737844ab2ccdc277aabb66ecd3f19cbc5bc4b484ad65"
+      }
+    }
+  },
+  "adaptive": {
+    "executable_sha256": "8854bc80e6c9248d56b4ac2b26ffc4cc6f611bf9853412d3c572c0f8f75fc6e2",
+    "backend": "legacy",
+    "source": "engine/private_resident.cpp",
+    "files": {
+      "src/paper/shared/detail/endpoint_evidence_gpu_full_kitti_20261010/mode.hpp": {
+        "original_sha256": "d39906a8e5ce16e54847dba0f45c373c72694d6551d332df78887eaca6e91f9b",
+        "export_sha256": "d39906a8e5ce16e54847dba0f45c373c72694d6551d332df78887eaca6e91f9b"
+      },
+      "src/paper/shared/detail/surface_factor_probe.cpp": {
+        "original_sha256": "46238686f78520977d8d92caccc4fd8fa90709fa83e73aeb861def544a4b31c6",
+        "export_sha256": "46238686f78520977d8d92caccc4fd8fa90709fa83e73aeb861def544a4b31c6"
+      },
+      "src/paper/adaptive/engine/conditional_surface_kernel_probe.cpp": {
+        "original_sha256": "61304536a160d136846a2290011f98a328e2e1d30ee8a51f3dba645eb069713f",
+        "export_sha256": "b70a9b0cf30fa669551d2a5844f30ab2773f26579d345fe6b58db01a2f017c2d"
+      },
+      "src/paper/adaptive/engine/footprint_normalized_csk_runner.cpp": {
+        "original_sha256": "de7ae469e76bf8e933dcb51fffe8b8da594f89e70f82afeb04928d841ef26f73",
+        "export_sha256": "4d11b6cc3eb4b0b87300b483978dcce2ce9029a0c2954a73485f84fe593dbc6a"
+      },
+      "src/paper/shared/engine/gpu_exact_knn_backend.hpp": {
+        "original_sha256": "71cb8705c751fff0c00f42d2d17929b65892e61e69db005069f2e3df6e36d787",
+        "export_sha256": "71cb8705c751fff0c00f42d2d17929b65892e61e69db005069f2e3df6e36d787"
+      },
+      "src/paper/adaptive/engine/private_resident.cpp": {
+        "original_sha256": "663f09838995b9b2ff13b7f8890e91c61e52c83c22bed19184b84b2f94b51a36",
+        "export_sha256": "98f02ba00808ecf733be29346444d9dfb74ad93e9cc0eb8e6f76e6432345dbfd"
+      },
+      "src/paper/adaptive/engine/private_runner.cpp": {
+        "original_sha256": "ee70506a935e1e1dd4b8f789f829091740c5a643f3b9ff1b3cab8172a723af0e",
+        "export_sha256": "79cd948ba9b941fddca163a0a5e1b6b970ea6087bcddeed92d15089623a25681"
+      }
+    }
+  },
+  "legacy": {
+    "files": {
+      "src/paper/legacy/detail/endpoint_evidence_gpu_full_kitti_20261010/energy.cuh": {
+        "original_sha256": "814b8ac1551f0f80505e97d73ee0e446467487f013714c032d57e92f1db211a3",
+        "export_sha256": "814b8ac1551f0f80505e97d73ee0e446467487f013714c032d57e92f1db211a3"
+      },
+      "src/paper/legacy/detail/gpu_exact_knn_kernel.cuh": {
+        "original_sha256": "6594ecfb58a294dcb1e2ace49f29122c76210c266bcbb21c8463c5dcc844ccda",
+        "export_sha256": "6594ecfb58a294dcb1e2ace49f29122c76210c266bcbb21c8463c5dcc844ccda"
+      },
+      "src/paper/legacy/engine/gpu_exact_knn_backend.cu": {
+        "original_sha256": "e41e8da10c24658237afabf8f39e52b478a7aa312a230c50efe3d761763f87a1",
+        "export_sha256": "e9ccaace10dbed532ca4508a2584d7328da81f663008e081c9fd5b90bee9ec2f"
+      },
+      "src/paper/shared/engine/gpu_exact_knn_backend.hpp": {
+        "original_sha256": "71cb8705c751fff0c00f42d2d17929b65892e61e69db005069f2e3df6e36d787",
+        "export_sha256": "71cb8705c751fff0c00f42d2d17929b65892e61e69db005069f2e3df6e36d787"
+      }
+    },
+    "archive_sha256": "c8bf45943b823e8f7af985dcb4b05e1deabebc76731d9f0bc5ed2b32ab98b104"
+  }
+}

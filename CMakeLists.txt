@@ -7,6 +7,10 @@ endif()
 project(FPCVO LANGUAGES C CXX CUDA)
 
 option(FPCVO_BUILD_PCD "Build the PCD input adapters in addition to KITTI BIN" ON)
+set(FPCVO_PAPER_DATASET "" CACHE STRING
+  "Build a paper benchmark runner: kitti, eth3d, nuscenes, waymo, modelnet40, or all")
+set_property(CACHE FPCVO_PAPER_DATASET PROPERTY STRINGS
+  "" kitti eth3d nuscenes waymo modelnet40 all)
 
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -24,7 +28,7 @@ find_package(PCL 1.12 REQUIRED COMPONENTS common io filters kdtree)
 
 include(cmake/FrozenFlags.cmake)
 
-function(add_registration_mode mode)
+function(add_registration_backend mode)
   string(TOUPPER "${mode}" mode_upper)
   set(mode_sources "${PROJECT_SOURCE_DIR}/src/${mode}")
   set(common_sources "${PROJECT_SOURCE_DIR}/src/common")
@@ -35,7 +39,13 @@ function(add_registration_mode mode)
   target_compile_definitions("${backend}" PRIVATE ${FPCVO_${mode_upper}_CUDA_DEFINITIONS})
   target_compile_options("${backend}" PRIVATE $<$<COMPILE_LANGUAGE:CUDA>:--expt-relaxed-constexpr>)
   target_link_libraries("${backend}" PRIVATE CUDA::cudart Eigen3::Eigen small_gicp::small_gicp)
+endfunction()
 
+function(add_registration_mode mode)
+  add_registration_backend("${mode}")
+  string(TOUPPER "${mode}" mode_upper)
+  set(mode_sources "${PROJECT_SOURCE_DIR}/src/${mode}")
+  set(common_sources "${PROJECT_SOURCE_DIR}/src/common")
   set(formats bin)
   if(FPCVO_BUILD_PCD)
     list(APPEND formats pcd)
@@ -48,7 +58,7 @@ function(add_registration_mode mode)
     target_compile_options("${target}" PRIVATE ${PCL_DEFINITIONS})
     target_compile_definitions("${target}" PRIVATE ${FPCVO_${mode_upper}_HOST_DEFINITIONS})
     target_link_libraries("${target}" PRIVATE
-      "${backend}" CUDA::cudart Eigen3::Eigen OpenMP::OpenMP_CXX small_gicp::small_gicp
+      "fpcvo_${mode}_backend" CUDA::cudart Eigen3::Eigen OpenMP::OpenMP_CXX small_gicp::small_gicp
       ${PCL_LIBRARIES}
     )
     if(format STREQUAL "pcd")
@@ -57,5 +67,9 @@ function(add_registration_mode mode)
   endforeach()
 endfunction()
 
-add_registration_mode(single)
-add_registration_mode(multi)
+if(FPCVO_PAPER_DATASET)
+  include(cmake/PaperBuilds.cmake)
+else()
+  add_registration_mode(single)
+  add_registration_mode(multi)
+endif()

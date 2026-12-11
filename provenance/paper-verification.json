@@ -1,0 +1,130 @@
+{
+  "scope": {
+    "archived_metric_replay": "All archived benchmark poses scored against original ground truth.",
+    "fresh_solves": "Selected original point cloud pairs solved with the clean build and archived binary.",
+    "new_full_benchmark_rerun": false
+  },
+  "build_environment": {
+    "compiler": "GCC 11.4.0",
+    "cuda": "12.8.93",
+    "gpu": "NVIDIA RTX 5880 Ada"
+  },
+  "archived_metric_replay": {
+    "kitti": {
+      "pairs": 23190,
+      "groups": 11,
+      "metrics": {
+        "translation_percent": 0.9784027855359896,
+        "rotation_deg_m": 0.003623181358185464
+      },
+      "capture_seal_sha256": "e867a13e18d0ceb15008c41244417b1cecdb88c60d97e27cb85f817fc133c798"
+    },
+    "eth3d": {
+      "pairs": 2798,
+      "ground_truth_eligible": 2416,
+      "groups": 5,
+      "metrics": {
+        "rpe": 0.0055656,
+        "ape": 0.0667256
+      },
+      "capture_seal_sha256": "6093a0554da228159f4475b2269f2a00ebab2ba49dd7e19cee10d2540ed67efd"
+    },
+    "nuscenes": {
+      "pairs": 5869,
+      "groups": 150,
+      "metrics": {
+        "translation_rmse_m": 1.2629233758920606,
+        "rotation_rmse_deg": 0.9120077953539897,
+        "pair_success_percent": 98.14278411995228,
+        "mean_pair_translation_m": 0.05460039563384622,
+        "mean_pair_rotation_deg": 0.11180931493192602
+      },
+      "capture_seal_sha256": "4d99502e9f7647bca7cfe63f6cffb8c3742d3c0a82f0ee180939c4499720ebf4"
+    },
+    "waymo": {
+      "pairs": 39785,
+      "groups": 202,
+      "metrics": {
+        "translation_rmse_m": 1.3381091084315944,
+        "rotation_rmse_deg": 0.5775250345012447,
+        "pair_success_percent": 99.96229734824682
+      },
+      "shared_subset": {
+        "contexts": 184,
+        "pairs": 36253,
+        "translation_rmse_m": 1.2102651828793227,
+        "rotation_rmse_deg": 0.5939376994633182
+      },
+      "capture_seal_sha256": "7bcae70e1ad9049a3006b2a31234faccec84a786fbb2b54d1b95c4d13def4305"
+    },
+    "modelnet40": {
+      "pairs": 9872,
+      "groups": 4,
+      "metrics": {
+        "noise": {
+          "translation_mean": 0.055939767528144765,
+          "rotation_mean_deg": 7.802560385233777,
+          "success_percent": 85.21069692058347
+        },
+        "outlier": {
+          "translation_mean": 0.06990810474908432,
+          "rotation_mean_deg": 9.851577971365492,
+          "success_percent": 70.86709886547813
+        },
+        "crop": {
+          "translation_mean": 0.3610385379151241,
+          "rotation_mean_deg": 38.59525170744959,
+          "success_percent": 4.13290113452188
+        },
+        "crop_random": {
+          "translation_mean": 0.05769447498169277,
+          "rotation_mean_deg": 8.172387340342288,
+          "success_percent": 84.03565640194489
+        }
+      },
+      "capture_seal_sha256": "d02fddbea80576f4126c8ffe5ec27bb67043ad29ea44a0f47ae3a07a566a424e"
+    }
+  },
+  "fresh_solves": {
+    "kitti": {
+      "pairs": 22,
+      "max_absolute_pose_difference": {
+        "rebuilt_vs_original": 1.3322676295501878e-15,
+        "original_vs_capture": 8.881784197001252e-16,
+        "rebuilt_vs_capture": 1.5543122344752192e-15
+      }
+    },
+    "eth3d": {
+      "pairs": 10,
+      "max_absolute_pose_difference": {
+        "rebuilt_vs_original": 2.220446049250313e-16,
+        "original_vs_capture": 1.1102230246251565e-16,
+        "rebuilt_vs_capture": 2.220446049250313e-16
+      }
+    },
+    "nuscenes": {
+      "pairs": 16,
+      "max_absolute_pose_difference": {
+        "rebuilt_vs_original": 8.881784197001252e-16,
+        "original_vs_capture": 8.881784197001252e-16,
+        "rebuilt_vs_capture": 3.608224830031759e-16
+      }
+    },
+    "waymo": {
+      "pairs": 16,
+      "max_absolute_pose_difference": {
+        "rebuilt_vs_original": 4.163336342344337e-16,
+        "original_vs_capture": 3.885780586188048e-16,
+        "rebuilt_vs_capture": 2.220446049250313e-16
+      }
+    },
+    "modelnet40": {
+      "pairs": 16,
+      "max_absolute_pose_difference": {
+        "rebuilt_vs_original": 0.0,
+        "original_vs_capture": 0.0,
+        "rebuilt_vs_capture": 0.0
+      }
+    }
+  }
+}

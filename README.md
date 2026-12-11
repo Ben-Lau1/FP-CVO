@@ -6,12 +6,15 @@ neighborhood-constrained kernel responses in both registration directions.
 
 | Mode | Resolution schedule | Use |
 | --- | --- | --- |
-| `single` | One voxel resolution throughout. Two pose stages use the same geometry and different kernel settings. | Default. The configuration used for the scene benchmarks in the FP-CVO manuscript. |
+| `single` | One voxel resolution throughout. Two pose stages use the same geometry and different kernel settings. | Default for pair registration. |
 | `multi` | The original coarse, medium, and fine sequence, with pose transfer between levels. | Run the earlier multiresolution implementation. |
 
 Both modes use the registration kernels and parameters from the corresponding
 frozen builds. Geometry preprocessing and pose updates run on the CPU.
 Candidate search and objective evaluation use CUDA.
+
+To reproduce a paper benchmark, select its archived build and runtime preset
+from the [paper benchmark instructions](provenance/paper-benchmarks.md).
 
 ## Build
 
@@ -66,6 +69,7 @@ Use single mode for those inputs.
 - `src/single/` and `src/multi/` contain each mode's host schedule and CUDA implementation.
 - `cmake/FrozenFlags.cmake` records the registration compile definitions from each frozen build.
 - `provenance/frozen-builds.json` records the original binary and exported source hashes.
+- `src/paper/` and `configs/paper_benchmarks.json` contain the benchmark runners and settings.
 
 See [integration verification](provenance/verification.md) for the build
 and frozen-binary comparisons.
